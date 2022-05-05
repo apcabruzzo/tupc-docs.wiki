@@ -1,1 +1,2 @@
-* Inviare una richiesta di adesione all'organizzazione : andrea.cipollone@regione.abruzzo.it
+* Inviare una richiesta di adesione all'organizzazione: andrea.cipollone@regione.abruzzo.it
+* 
