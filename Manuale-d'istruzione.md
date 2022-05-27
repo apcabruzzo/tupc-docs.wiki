@@ -3,4 +3,4 @@
 Per **essere autorizzati a modificare direttamente la proposta del testo di Legge**:
 * inviare una richiesta di autorizzazione ad: andrea.cipollone@regione.abruzzo.it.
 
-**Per proporre modifiche**, non è necessaria nessuna autorizzazione;
+**Per proporre modifiche**, non è necessaria nessuna autorizzazione.
