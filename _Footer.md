@@ -1,2 +1,2 @@
 APC Regione Abruzzo
-http://www.protezionecivile.aregione.abruzzo.it
+http://www.protezionecivile.regione.abruzzo.it
