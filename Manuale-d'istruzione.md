@@ -1,4 +1,4 @@
-Per partecipare attivamente alla stesura della proposta di Legge sul T.U. di Protezione Civile Regionale, la prima cosa da fare è:
+Per partecipare attivamente alla stesura della proposta di un T.U. di Protezione Civile Regionale, la prima cosa da fare è:
 
 * creare un account su github [... qui](https://github.com/login);
 
