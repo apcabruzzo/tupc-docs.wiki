@@ -1,6 +1,6 @@
 Per partecipare attivamente alla stesura della proposta di Legge sul T.U. di Protezione Civile, la prima cosa da fare è:
 
-* creare un account su github;
+* creare un account su github `(qui) <https://github.com/login>`_;
 
 Per **essere autorizzati a modificare direttamente la proposta del testo di Legge**:
 * inviare una richiesta di autorizzazione ad: andrea.cipollone@regione.abruzzo.it.
