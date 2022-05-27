@@ -4,4 +4,4 @@ Ecco il progetto:
 * [finalità](https://github.com/apcabruzzo/tupc-docs/wiki/Finalit%C3%A0-del-Progetto);
 * [come partecipare](https://github.com/apcabruzzo/tupc-docs/wiki/Manuale-d'istruzione)
 
-**oppure puoi utilizzare il menu di destra**.
+Per la navigazione della sezione wiki, **puoi utilizzare il menu di destra**.
