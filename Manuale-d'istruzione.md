@@ -5,4 +5,4 @@ Per partecipare attivamente alla stesura della proposta di Legge sul T.U. di Pro
 Per **essere autorizzati a modificare direttamente la proposta di Legge**:
 * inviare una richiesta di autorizzazione ad: andrea.cipollone@regione.abruzzo.it.
 
-**Per proporre modifiche**, non è necessaria nessuna autorizzazione.
+**Per proporre modifiche**, non è necessaria nessuna autorizzazione. E' sufficiente essere loggati e modificare il testo.
