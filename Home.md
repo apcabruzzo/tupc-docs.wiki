@@ -3,6 +3,6 @@ L’Agenzia Regionale di Protezione Civile Abruzzo, a seguito del 5NAP (5° Pian
 Ecco il progetto:
 * [finalità](https://github.com/apcabruzzo/tupc-docs/wiki/Finalit%C3%A0-del-Progetto);
 * [come partecipare](https://github.com/apcabruzzo/tupc-docs/wiki/Manuale-d'istruzione);
-* [assistenza tecnica]()
+* [assistenza tecnica](https://github.com/apcabruzzo/tupc-docs/wiki/Assistenza-tecnica)
 
 Per la navigazione della sezione wiki, **puoi utilizzare il menu di destra**.
