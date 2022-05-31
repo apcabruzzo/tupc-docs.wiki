@@ -1,0 +1,1 @@
+Le finalità della seguente pubblicazione, sono quelle indicate dal 5NAP (5° Piano d’Azione Nazionale per il Governo Aperto).
