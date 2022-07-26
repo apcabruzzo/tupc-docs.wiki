@@ -5,6 +5,7 @@ Ecco il progetto:
 * [Come partecipare](https://github.com/apcabruzzo/tupc-docs/wiki/Manuale-d'istruzione);
 * [Assistenza tecnica](https://github.com/apcabruzzo/tupc-docs/wiki/Assistenza-tecnica)
 * [Regole di comportamento e termini d’uso](https://github.com/apcabruzzo/tupc-docs/wiki/Regole-di-comportamento-e-termini-d%E2%80%99uso)
-* [Termini e modalità di partecipazione](https://github.com/apcabruzzo/tupc-docs/wiki/Termini-e-modalit%C3%A0-di-partecipazione)
+* [Modalità di partecipazione](https://github.com/apcabruzzo/tupc-docs/wiki/Termini-e-modalit%C3%A0-di-partecipazione)
+* [Privacy](https://github.com/apcabruzzo/tupc-docs/wiki/Termini-e-modalit%C3%A0-di-partecipazione)
 
 Per la navigazione della sezione wiki, **puoi utilizzare il menu di destra**.
